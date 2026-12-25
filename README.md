@@ -4,6 +4,9 @@ A playable **Famicom / NES** port of the classic **NASU** minigame from *Yume Ni
 
 Runs in any NES/Famicom emulator (such as **Mesen**) as well as on original Famicom hardware via a 60-pin flashcart.
 
+# NASU (Famicom / NES Homebrew)
+![image.png](https://github.com/Sunvalley24/YumeNikkiNasu-famicon/blob/main/image.png)
+
 ## Features
 - **Authentic Gameplay:** Jump to catch and eat falling eggplants (`+10` pts)—standing still on the ground will not catch them, and letting an eggplant hit the grass triggers Game Over.
 - **Red Bonus Eggplants:** Bounces across the grass from left to right (`+300` pts solo, or **`+1,000` pts** if eaten together with a falling eggplant!).
