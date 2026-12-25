@@ -27,12 +27,12 @@ Runs in any NES/Famicom emulator (such as **Mesen**) as well as on original Fami
 
 ## How to Play
 1. Download **`nasu.nes`** from this repository (or from the **Releases** page).
-2. Open **`nasu.nes`** in an NES/Famicom emulator like [Mesen](https://github.com) or load it onto a Famicom flashcart.
+2. Open **`nasu.nes`** in an NES/Famicom emulator like [Mesen](https://www.mesen.ca/) or load it onto a Famicom flashcart.
 
 ## Building from Source (Windows)
-1. Install [cc65](https://github.io) to `C:\cc65`.
+1. Install [cc65](https://sourceforge.net/projects/cc65/) to `C:\cc65`.
 2. Double-click **`build.bat`** to compile `crt0.s`, `nasu_gfx.h`, and `main.c` into `nasu.nes`.
 
 ## Credits
 - Original *Yume Nikki* & *NASU* minigame by **Kikiyama** (©2004).
-- Sprite and audio reference from [Grymskvll/NASU_HTML5](https://github.com).
+- Sprite and audio reference from [Grymskvll/NASU_HTML5](https://github.com/Grymskvll/NASU_HTML5).
