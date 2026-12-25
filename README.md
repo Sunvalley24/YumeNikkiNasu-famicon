@@ -4,7 +4,7 @@ A playable **Famicom / NES** port of the classic **NASU** minigame from *Yume Ni
 
 Runs in any NES/Famicom emulator (such as **Mesen**) as well as on original Famicom hardware via a 60-pin flashcart.
 
-# NASU (Famicom / NES Homebrew)
+## Gameplay
 ![image.png](https://github.com/Sunvalley24/YumeNikkiNasu-famicon/blob/main/image.png)
 
 ## Features
